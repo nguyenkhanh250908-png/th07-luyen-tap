@@ -8,4 +8,5 @@ def gioi_thieu_hang_the():
     Returns:
         None: Chỉ hiển thị thông tin.
     """
-    pass
+    print("Hạng A: 200.000 đồng/năm, giảm 25%")
+    print("Hạng B: 100.000 đồng/năm, giảm 10%")
