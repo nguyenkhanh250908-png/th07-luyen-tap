@@ -1,3 +1,4 @@
+#Nhâm Nguyễn Nam Khánh
 def tinh_tien_sau_giam(hang, tong_tien):
     """Tính tiền hóa đơn sau giảm giá.
 
@@ -7,4 +8,8 @@ def tinh_tien_sau_giam(hang, tong_tien):
     Returns:
         int: Số tiền phải trả, làm tròn đến đồng.
     """
-    pass
+    if hang == "A":
+        ty_le = 0.25
+    else:
+        ty_le = 0.10
+    return round(tong_tien * (1 - ty_le))
