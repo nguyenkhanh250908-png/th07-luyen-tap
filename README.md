@@ -13,7 +13,7 @@ Mục tiêu: giới thiệu hai hạng thẻ và tính tiền hóa đơn sau gi�
     └── tinh_tien_sau_giam(hang, tong_tien)
 
 ## Thành viên và nhiệm vụ
-Bài luyện tập cá nhân: một sinh viên thực hiện cả 4 hàm.
+Bài luyện tập cá nhân: một sinh viên thực hiện cả 2 hàm.
 
 ## Cách chạy
     python3 the_thanh_vien.py
