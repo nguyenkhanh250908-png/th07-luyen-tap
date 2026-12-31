@@ -13,7 +13,8 @@ Mục tiêu: giới thiệu hai hạng thẻ và tính tiền hóa đơn sau gi�
 
 ## Thành viên và nhiệm vụ
 Bài luyện tập cá nhân: một sinh viên thực hiện cả 4 hàm.
+Bài luyện tập nhóm: chia đều nhiệm vụ mỗi thành viên thực hiện 2 commit
 
 ## Cách chạy
-    python3 the_thanh_vien.py
-    python3 kiem_tra.py
+    python the_thanh_vien.py
+    python kiem_tra.py
