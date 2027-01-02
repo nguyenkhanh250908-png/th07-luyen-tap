@@ -13,8 +13,7 @@ def gioi_thieu_hang_the():
 
 
 def chon_hang_the():
-    """Gọi gioi_thieu_hang_the(), nhận lựa chọn A hoặc B.
-    Hỏi lại nếu lựa chọn không hợp lệ.
+    """Gọi gioi_thieu_hang_the() rồi cho người dùng chọn hạng A hoặc B.
 
     Args:
         Không có.
@@ -22,11 +21,11 @@ def chon_hang_the():
         str: "A" hoặc "B".
     """
     gioi_thieu_hang_the()
-    hang = input("Chọn hạng (A/B): ").upper()
-    while hang not in ("A", "B"):
-        hang = input("Chọn lại (A/B): ").upper()
+    hang = input("Mời chọn hạng thẻ A hoặc B: ").upper()
+    while hang != "A" and hang != "B":
+        print("Hạng thẻ không hợp lệ! Vui lòng chọn lại.")
+        hang = input("Mời chọn lại hạng thẻ A hoặc B: ").upper()
     return hang
-
 
 def tinh_tien_sau_giam(hang, tong_tien):
     """Tính tiền hóa đơn sau giảm giá.
